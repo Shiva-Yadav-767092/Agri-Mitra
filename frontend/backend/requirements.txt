@@ -1,0 +1,16 @@
+# Agri Mitra Backend
+flask==3.0.0
+flask-cors==4.0.0
+PyMySQL==1.1.0
+python-dotenv==1.0.0
+gunicorn==21.2.0
+
+# Auth & security
+itsdangerous==2.1.2
+
+# AI & Voice (optional - install if using)
+openai>=1.0.0
+requests>=2.31.0
+# google-cloud-speech>=2.22.0
+# google-cloud-texttospeech>=2.14.0
+# google-cloud-translate>=3.12.0
